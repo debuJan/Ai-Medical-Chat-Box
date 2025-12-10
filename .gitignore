@@ -1,0 +1,25 @@
+# Ignore all environment files
+.env
+*.env
+medical-chatbot-refactored-main/.env
+
+# Ignore FAISS index files
+vectorstore/db_faiss/
+medical-chatbot-refactored-main/vectorstore/db_faiss/
+medical-chatbot-refactored-main/.gitignore.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+medical-chatbot-refactored-main/.idea/
+.vscode/
+
+# Lock files
+*.lock
+
+# Large datasets and PDFs
+*.pdf
+medical-chatbot-refactored-main/data/*.pdf
